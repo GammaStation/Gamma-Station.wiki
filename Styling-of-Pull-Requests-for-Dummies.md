@@ -1,10 +1,10 @@
 ### Содержание:
-1) [Введение](https://github.com/TauCetiStation/TauCetiClassic/wiki/Styling-of-Pull-Requests-for-Dummies#Введение)
-1) [Что такое ПР?](https://github.com/TauCetiStation/TauCetiClassic/wiki/Styling-of-Pull-Requests-for-Dummies#%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%9F%D0%A0)
-1) [Название](https://github.com/TauCetiStation/TauCetiClassic/wiki/Styling-of-Pull-Requests-for-Dummies#Название)
-1) [Описание](https://github.com/TauCetiStation/TauCetiClassic/wiki/Styling-of-Pull-Requests-for-Dummies#Описание)
-1) [Чейнджлог](https://github.com/TauCetiStation/TauCetiClassic/wiki/Styling-of-Pull-Requests-for-Dummies#Чейнджлог)
-1) [Важно](https://github.com/TauCetiStation/TauCetiClassic/wiki/Styling-of-Pull-Requests-for-Dummies#%D0%92%D0%B0%D0%B6%D0%BD%D0%BE-2)
+1) [Введение](https://github.com/GammaStation/Gamma-Station/wiki/Styling-of-Pull-Requests-for-Dummies#Введение)
+1) [Что такое ПР?](https://github.com/GammaStation/Gamma-Station/wiki/Styling-of-Pull-Requests-for-Dummies#%D0%A7%D1%82%D0%BE-%D1%82%D0%B0%D0%BA%D0%BE%D0%B5-%D0%9F%D0%A0)
+1) [Название](https://github.com/GammaStation/Gamma-Station/wiki/Styling-of-Pull-Requests-for-Dummies#Название)
+1) [Описание](https://github.com/GammaStation/Gamma-Station/wiki/Styling-of-Pull-Requests-for-Dummies#Описание)
+1) [Чейнджлог](https://github.com/GammaStation/Gamma-Station/wiki/Styling-of-Pull-Requests-for-Dummies#Чейнджлог)
+1) [Важно](https://github.com/GammaStation/Gamma-Station/wiki/Styling-of-Pull-Requests-for-Dummies#%D0%92%D0%B0%D0%B6%D0%BD%D0%BE-2)
 
 <hr>
 
